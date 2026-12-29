@@ -1,0 +1,251 @@
+time_et,strategy,league,match,score,signal_play,odds,weight,edge,result,pnl_pts
+Dec 28 · 4:39 PM EST,Adaptive Halftime Under,Primeira Liga,FC Porto vs Nacional,2-1,Match Under 4.75 (at 2-1),1.85,1.00,Live HT,WIN,0.85
+Dec 28 · 2:36 PM EST,Adaptive Halftime Under,Primeira Liga,GIL Vicente vs Arouca,1-1,Match Under 3.25 (at 1-1),1.95,1.00,Live HT,WIN,0.95
+Dec 27 · 2:21 PM EST,Halftime Home Edge,Serie B,Sampdoria vs Hellas Verona,1-0,2H Home 0.0,1.95,1.00,Live HT,LOSS,-1.00
+Dec 27 · 9:54 AM EST,Fav-Draw Under Fade,Serie B,Mantova vs Padova,0-0,Match Under 1.5 (at 0-0),1.90,1.00,Live HT,WIN,0.90
+Dec 27 · 9:54 AM EST,Adaptive Halftime Under,Serie B,Arezzo vs Vicenza Virtus,1-1,Match Under 3.25 (at 1-1),1.93,1.00,Live HT,WIN,0.93
+Dec 27 · 9:51 AM EST,Halftime Home Edge,Serie B,Sudtirol vs Carrarese,0-2,2H Home +0.50,1.95,1.00,Live HT,LOSS,-1.00
+Dec 27 · 9:51 AM EST,Fav-Draw Under Fade,Serie B,Cremonese vs Ascoli,0-0,Match Under 1.25 (at 0-0),2.05,1.00,Live HT,LOSS,-1.00
+Dec 27 · 9:51 AM EST,Fav-Draw Under Fade,Serie B,Catanzaro vs Empoli,0-0,Match Under 1.5 (at 0-0),1.93,1.00,Live HT,WIN,0.93
+Dec 27 · 8:21 AM EST,High-xG 2H Over,Jupiler Pro League,Anderlecht vs St. Truiden,2-1,Match Over 4.75 (at 2-1),1.95,1.00,Live HT,LOSS,-1.00
+Dec 26 · 1:36 PM EST,Halftime Home Edge,Premiership,Kilmarnock vs Rangers,0-2,2H Home +0.75,2.05,1.00,Live HT,HALF_LOSS,-0.50
+Dec 26 · 12:06 PM EST,Halftime Home Edge,Serie B,Avellino vs Juve Stabia,3-0,2H Home -0.25,2.08,1.00,Live HT,WIN,1.07
+Dec 26 · 11:18 AM EST,Halftime Home Edge,League Two,Fleetwood Town vs Crewe,1-0,2H Home -0.25,2.05,1.00,Live HT,LOSS,-1.00
+Dec 26 · 10:54 AM EST,Halftime Home Edge,League One,Luton vs Bromley,2-0,2H Home -0.75,1.95,1.00,Live HT,WIN,0.95
+Dec 26 · 10:54 AM EST,Halftime Home Edge,League One,Doncaster vs Wigan,1-0,2H Home 0.0,1.82,1.00,Live HT,WIN,0.82
+Dec 26 · 10:54 AM EST,Adaptive Halftime Under,League Two,Salford City vs Grimsby,1-1,Match Under 3.75 (at 1-1),1.82,1.00,Live HT,WIN,0.82
+Dec 26 · 10:54 AM EST,High-xG 2H Over,Championship,Portsmouth vs Watford,3-1,Match Over 5.25 (at 3-1),1.90,1.00,Live HT,WIN,0.90
+Dec 26 · 10:51 AM EST,Halftime Home Edge,League One,Peterborough vs Wycombe,2-0,2H Home +0.25,1.93,1.00,Live HT,LOSS,-1.00
+Dec 26 · 10:51 AM EST,Halftime Home Edge,League Two,Tranmere vs Accrington ST,3-0,2H Home 0.0,1.85,1.00,Live HT,PUSH,0.00
+Dec 26 · 10:51 AM EST,Adaptive Halftime Under,Championship,Preston vs Derby,0-0,Match Under 1.25 (at 0-0),1.88,1.00,Live HT,LOSS,-1.00
+Dec 26 · 10:51 AM EST,Fav-Draw Under Fade,Championship,Charlton vs Southampton,1-1,Match Under 3.5 (at 1-1),2.05,1.00,Live HT,WIN,1.05
+Dec 26 · 10:51 AM EST,Fav-Draw Under Fade,Premier League,Ipswich vs Brentford,0-0,Match Under 1.5 (at 0-0),1.98,1.00,Live HT,WIN,0.97
+Dec 26 · 10:51 AM EST,Adaptive Halftime Under,Premier League,Fulham vs Brighton,0-1,Match Under 2.5 (at 0-1),1.90,1.00,Live HT,LOSS,-1.00
+Dec 26 · 10:51 AM EST,Halftime Home Edge,Championship,Livingston vs Stenhousemuir,2-2,2H Home -0.75,2.02,1.00,Live HT,HALF_WIN,0.51
+Dec 26 · 10:48 AM EST,Adaptive Halftime Under,League One,Stevenage vs Reading,0-0,Match Under 1.25 (at 0-0),1.95,1.00,Live HT,LOSS,-1.00
+Dec 26 · 10:48 AM EST,Fav-Draw Under Fade,League One,Mansfield Town vs Barnsley,0-0,Match Under 1.75 (at 0-0),1.82,1.00,Live HT,LOSS,-1.00
+Dec 26 · 10:48 AM EST,Fav-Draw Under Fade,League One,Leicester vs AFC Wimbledon,0-0,Match Under 1.75 (at 0-0),1.82,1.00,Live HT,LOSS,-1.00
+Dec 26 · 10:48 AM EST,Halftime Home Edge,League One,Burton Albion vs Sheffield Wednesday,0-0,2H Home +0.25,1.95,1.00,Live HT,HALF_WIN,0.47
+Dec 26 · 10:48 AM EST,Halftime Home Edge,League Two,Chesterfield vs Northampton,3-0,2H Home -0.50,1.93,1.00,Live HT,LOSS,-1.00
+Dec 26 · 10:48 AM EST,Adaptive Halftime Under,Championship,Wolves vs Swansea,1-0,Match Under 2.5 (at 1-0),1.90,1.00,Live HT,LOSS,-1.00
+Dec 26 · 10:48 AM EST,Fav-Draw Under Fade,Championship,QPR vs Bristol City,0-0,Match Under 1.5 (at 0-0),1.95,1.00,Live HT,LOSS,-1.00
+Dec 26 · 10:48 AM EST,Halftime Home Edge,Premier League,Tottenham vs Bournemouth,1-0,2H Home 0.0,1.85,1.00,Live HT,PUSH,0.00
+Dec 26 · 10:48 AM EST,Halftime Home Edge,Premiership,Falkirk vs Dundee Utd,0-1,2H Home 0.0,2.02,1.00,Live HT,PUSH,0.00
+Dec 26 · 10:48 AM EST,Fav-Draw Under Fade,Premiership,Celtic vs Motherwell,0-0,Match Under 1.75 (at 0-0),2.02,1.00,Live HT,HALF_LOSS,-0.50
+Dec 26 · 8:18 AM EST,Halftime Home Edge,Premier League,Aston Villa vs Leeds,2-0,2H Home 0.0,1.80,1.00,Live HT,PUSH,0.00
+Dec 26 · 4:30 AM EST,Halftime Home Edge,A-League,Western Sydney Wanderers vs Newcastle Jets,2-1,2H Home -0.25,1.90,1.00,Live HT,WIN,0.90
+Dec 23 · 4:06 PM EST,Halftime Home Edge,Segunda Liga,Tondela vs Benfica B,1-1,2H Home 0.0,1.98,1.00,Live HT,PUSH,0.00
+Dec 23 · 3:18 PM EST,Fav-Draw Under Fade,Championship,Arbroath vs Inverness CT,0-0,Match Under 1.25 (at 0-0),1.98,1.00,Live HT,HALF_WIN,0.49
+Dec 21 · 3:54 PM EST,Halftime Home Edge,La Liga,Athletic Club vs Real Betis,0-1,2H Home +0.25,1.82,1.00,Live HT,WIN,0.82
+Dec 21 · 3:24 PM EST,High-xG 2H Over,Segunda División,Celta de Vigo II vs Eldense,1-2,Match Over 4.25 (at 1-2),1.75,1.00,Live HT,HALF_LOSS,-0.50
+Dec 21 · 1:03 PM EST,Adaptive Halftime Under,Eliteserien,Ham-Kam vs Kongsvinger,1-0,Match Under 2.75 (at 1-0),1.82,1.00,Live HT,WIN,0.82
+Dec 21 · 12:54 PM EST,High-xG 2H Over,Pro League,Al-Ittihad FC vs Al Shabab,2-3,Match Over 6.75 (at 2-3),1.77,1.00,Live HT,WIN,0.78
+Dec 21 · 12:48 PM EST,Fav-Draw Under Fade,Süper Lig,Trabzonspor vs Kocaelispor,0-0,Match Under 1.25 (at 0-0),1.95,1.00,Live HT,HALF_WIN,0.47
+Dec 21 · 9:48 AM EST,Fav-Draw Under Fade,1. Lig,Mardin 1969 vs Pendikspor,0-0,Match Under 1.25 (at 0-0),1.85,1.00,Live HT,LOSS,-1.00
+Dec 20 · 4:18 PM EST,Adaptive Halftime Under,Primeira Liga,Santa Clara vs Vitória SC,0-0,Match Under 1.25 (at 0-0),1.88,1.00,Live HT,LOSS,-1.00
+Dec 20 · 3:36 PM EST,Adaptive Halftime Under,Serie A,Atalanta vs Napoli,1-2,Match Under 4.75 (at 1-2),1.95,1.00,Live HT,WIN,0.95
+Dec 20 · 3:28 PM EST,Live Signal (S7),La Liga,Deportivo La Coruna vs Real Madrid,0-1,Match Over 3.75 (at 0-1),1.93,1.00,Live HT,LOSS,-1.00
+Dec 20 · 2:51 PM EST,Adaptive Halftime Under,Eredivisie,PSV Eindhoven vs PEC Zwolle,0-0,Match Under 2 (at 0-0),1.98,1.00,Live HT,WIN,0.97
+Dec 20 · 2:21 PM EST,Adaptive Halftime Under,3. Liga,Fortuna Düsseldorf vs Rot-Weiß Essen,1-1,Match Under 3.25 (at 1-1),1.95,1.00,Live HT,HALF_WIN,0.47
+Dec 20 · 2:06 PM EST,High-xG 2H Over,Jupiler Pro League,KVC Westerlo vs Gent,2-0,Match Over 3.5 (at 2-0),1.80,1.00,Live HT,WIN,0.80
+Dec 20 · 1:30 PM EST,Adaptive Halftime Under,Segunda División,Sporting Gijon vs Leganes,2-0,Match Under 3.25 (at 2-0),1.82,1.00,Live HT,HALF_WIN,0.41
+Dec 20 · 1:21 PM EST,Adaptive Halftime Under,Segunda División,FC Andorra vs Cadiz,0-0,Match Under 1.25 (at 0-0),1.98,1.00,Live HT,HALF_WIN,0.49
+Dec 20 · 12:22 PM EST,Halftime Home Edge,Coupe de France,Saint-Omer vs Racing Besançon,1-2,2H Home 0.0,1.98,1.00,Live HT,LOSS,-1.00
+Dec 20 · 12:22 PM EST,Adaptive Halftime Under,Coupe de France,Fleury 91 vs Concarneau,0-1,Match Under 2.5 (at 0-1),1.85,1.00,Live HT,LOSS,-1.00
+Dec 20 · 12:22 PM EST,Adaptive Halftime Under,Premier League,Arsenal vs Manchester United,2-1,Match Under 4.75 (at 2-1),1.82,1.00,Live HT,HALF_LOSS,-0.50
+Dec 20 · 12:06 PM EST,Halftime Home Edge,Serie B,Palermo vs Virtus Entella,3-0,2H Home -0.50,1.82,1.00,Live HT,WIN,0.82
+Dec 20 · 11:36 AM EST,Halftime Home Edge,Eredivisie,GO Ahead Eagles vs Ajax,0-0,2H Home +0.50,1.85,1.00,Live HT,WIN,0.85
+Dec 20 · 11:24 AM EST,Adaptive Halftime Under,Super League,Servette FC vs BSC Young Boys,0-1,Match Under 2.5 (at 0-1),1.98,1.00,Live HT,LOSS,-1.00
+Dec 20 · 11:21 AM EST,Adaptive Halftime Under,Super League 1,Panathinaikos vs Iraklis 1908,0-0,Match Under 1.75 (at 0-0),1.90,1.00,Live HT,LOSS,-1.00
+Dec 20 · 11:21 AM EST,Halftime Home Edge,3. Liga,Verl vs Havelse,2-2,2H Home -0.50,1.90,1.00,Live HT,WIN,0.90
+Dec 20 · 10:57 AM EST,Adaptive Halftime Under,Super League 1,Olympiakos Piraeus vs Panetolikos,1-0,Match Under 2.75 (at 1-0),1.95,1.00,Live HT,LOSS,-1.00
+Dec 20 · 10:51 AM EST,High-xG 2H Over,Jupiler Pro League,St. Truiden vs Kortrijk,2-0,Match Over 3.75 (at 2-0),1.95,1.00,Live HT,WIN,0.95
+Dec 20 · 10:21 AM EST,Halftime Home Edge,Bundesliga,SC Freiburg vs VfB Stuttgart,1-0,2H Home 0.0,1.80,1.00,Live HT,PUSH,0.00
+Dec 20 · 10:21 AM EST,Adaptive Halftime Under,Premiership,Rangers vs Heart Of Midlothian,2-0,Match Under 3.75 (at 2-0),1.85,1.00,Live HT,LOSS,-1.00
+Dec 20 · 9:51 AM EST,Adaptive Halftime Under,Premier League,Sunderland vs Crystal Palace,0-2,Match Under 3.25 (at 0-2),1.88,1.00,Live HT,LOSS,-1.00
+Dec 20 · 9:51 AM EST,Red Card 11v10 Edge,HNL,Dinamo Zagreb vs HNK Hajduk Split,1-0,2H Away -0.25,2.10,1.00,Live HT,HALF_LOSS,-0.50
+Dec 20 · 9:48 AM EST,Halftime Home Edge,Coupe de France,Lyon vs Nancy,2-1,2H Home -0.50,1.98,1.00,Live HT,LOSS,-1.00
+Dec 20 · 9:48 AM EST,Adaptive Halftime Under,Serie A,Venezia vs Monza,1-1,Match Under 3.25 (at 1-1),1.80,1.00,Live HT,HALF_WIN,0.40
+Dec 20 · 9:33 AM EST,Adaptive Halftime Under,Coupe de France,Paris FC vs Sochaux,1-0,Match Under 2.5 (at 1-0),1.95,1.00,Live HT,LOSS,-1.00
+Dec 20 · 9:21 AM EST,Adaptive Halftime Under,Eredivisie,Feyenoord vs Twente,1-0,Match Under 2.75 (at 1-0),1.82,1.00,Live HT,LOSS,-1.00
+Dec 20 · 9:21 AM EST,Halftime Home Edge,Eredivisie,Cambuur vs Groningen,0-0,2H Home 0.0,1.82,1.00,Live HT,LOSS,-1.00
+Dec 20 · 8:48 AM EST,Halftime Home Edge,Süper Lig,Samsunspor vs Gaziantep FK,1-0,2H Home -0.25,1.88,1.00,Live HT,LOSS,-1.00
+Dec 20 · 8:48 AM EST,Adaptive Halftime Under,League Two,Colchester vs Fleetwood Town,0-0,Match Under 1.25 (at 0-0),1.90,1.00,Live HT,HALF_WIN,0.45
+Dec 20 · 8:27 AM EST,Adaptive Halftime Under,2. Bundesliga,1. FC Heidenheim vs Eintracht Braunschweig,1-1,Match Under 3.75 (at 1-1),1.98,1.00,Live HT,LOSS,-1.00
+Dec 20 · 8:21 AM EST,Live Signal (S6),La Liga,Rayo Vallecano vs Malaga,0-1,Match Over 3.5 (at 0-1),1.82,1.00,Live HT,WIN,0.82
+Dec 20 · 8:18 AM EST,Adaptive Halftime Under,2. Bundesliga,SV Darmstadt 98 vs SpVgg Greuther Fürth,2-0,Match Under 3.5 (at 2-0),1.88,1.00,Live HT,WIN,0.88
+Dec 20 · 6:21 AM EST,Halftime Home Edge,Süper Lig,Gençlerbirliği S.K. vs Çorum FK,1-1,2H Home 0.0,1.82,1.00,Live HT,WIN,0.82
+Dec 20 · 3:54 AM EST,Adaptive Halftime Under,A-League,Adelaide United vs Newcastle Jets,0-0,Match Under 2 (at 0-0),1.82,1.00,Live HT,PUSH,0.00
+Dec 19 · 4:00 PM EST,Adaptive Halftime Under,La Liga,Barcelona vs Real Sociedad,2-0,Match Under 4 (at 2-0),1.88,1.00,Live HT,WIN,0.88
+Dec 19 · 3:51 PM EST,Live Signal (S1),Segunda División,Almeria vs Valladolid,0-3,Match Over 4.5 (at 0-3),1.90,1.00,Live HT,LOSS,-1.00
+Dec 19 · 3:51 PM EST,Adaptive Halftime Under,Eredivisie,Utrecht vs Heerenveen,0-0,Match Under 1.5 (at 0-0),1.95,1.00,Live HT,WIN,0.95
+Dec 19 · 3:36 PM EST,Adaptive Halftime Under,Serie A,AS Roma vs Juventus,0-2,Match Under 3.5 (at 0-2),1.95,1.00,Live HT,WIN,0.95
+Dec 19 · 3:18 PM EST,Adaptive Halftime Under,2. Bundesliga,VfL Bochum vs 1. FC Magdeburg,0-0,Match Under 1.25 (at 0-0),1.98,1.00,Live HT,LOSS,-1.00
+Dec 19 · 2:48 PM EST,Adaptive Halftime Under,Eerste Divisie,Almere City FC vs Vitesse,0-0,Match Under 1.75 (at 0-0),1.88,1.00,Live HT,WIN,0.88
+Dec 19 · 1:27 PM EST,Adaptive Halftime Under,Super League 1,Asteras Tripolis vs PAOK,0-1,Match Under 2.25 (at 0-1),1.98,1.00,Live HT,LOSS,-1.00
+Dec 19 · 1:27 PM EST,Halftime Home Edge,La Liga,Osasuna vs Villarreal,1-3,2H Home +0.75,1.85,1.00,Live HT,WIN,0.85
+Dec 19 · 1:18 PM EST,Adaptive Halftime Under,Segunda División,Burgos vs Girona,0-1,Match Under 2.25 (at 0-1),1.82,1.00,Live HT,LOSS,-1.00
+Dec 19 · 1:11 PM EST,Live Signal (S7),Premier League,Liverpool vs Tottenham,1-0,Match Over 3 (at 1-0),1.93,1.00,Live HT,PUSH,0.00
+Dec 19 · 12:54 PM EST,Adaptive Halftime Under,Super League,Lausanne vs FC ST. Gallen,1-1,Match Under 3.75 (at 1-1),1.98,1.00,Live HT,HALF_LOSS,-0.50
+Dec 19 · 12:51 PM EST,Adaptive Halftime Under,Serie A,AC Milan vs Como,1-0,Match Under 2.5 (at 1-0),1.85,1.00,Live HT,WIN,0.85
+Dec 19 · 12:48 PM EST,Adaptive Halftime Under,HNL,HNK Rijeka vs NK Slaven Belupo,2-0,Match Under 3.5 (at 2-0),1.93,1.00,Live HT,WIN,0.93
+Dec 19 · 11:48 AM EST,Adaptive Halftime Under,Süper Lig,Galatasaray vs Alanyaspor,1-0,Match Under 2.75 (at 1-0),1.93,1.00,Live HT,WIN,0.93
+Dec 19 · 11:21 AM EST,Adaptive Halftime Under,Eerste Divisie,VVV Venlo vs Jong Utrecht,1-0,Match Under 2.75 (at 1-0),1.98,1.00,Live HT,LOSS,-1.00
+Dec 19 · 11:18 AM EST,Adaptive Halftime Under,Eredivisie,Excelsior vs AZ Alkmaar,1-1,Match Under 3.5 (at 1-1),1.88,1.00,Live HT,LOSS,-1.00
+Dec 19 · 10:54 AM EST,Adaptive Halftime Under,League Two,Rochdale vs Bristol Rovers,0-0,Match Under 1.5 (at 0-0),1.82,1.00,Live HT,WIN,0.82
+Dec 19 · 10:54 AM EST,Halftime Home Edge,Championship,Norwich vs Wolves,1-1,2H Home +1.0,1.80,1.00,Live HT,WIN,0.80
+Dec 19 · 10:52 AM EST,Adaptive Halftime Under,League One,Wycombe vs Doncaster,0-0,Match Under 1.5 (at 0-0),1.85,1.00,Live HT,WIN,0.85
+Dec 19 · 10:52 AM EST,Adaptive Halftime Under,League One,Reading vs Leicester,1-1,Match Under 3.5 (at 1-1),1.98,1.00,Live HT,WIN,0.97
+Dec 19 · 10:52 AM EST,Adaptive Halftime Under,League One,Plymouth vs Mansfield Town,1-2,Match Under 4.75 (at 1-2),1.82,1.00,Live HT,WIN,0.82
+Dec 19 · 10:52 AM EST,Adaptive Halftime Under,League One,AFC Wimbledon vs Oxford United,0-1,Match Under 2.5 (at 0-1),1.80,1.00,Live HT,WIN,0.80
+Dec 19 · 10:52 AM EST,Adaptive Halftime Under,League Two,York vs Crawley Town,2-0,Match Under 3.75 (at 2-0),1.93,1.00,Live HT,LOSS,-1.00
+Dec 19 · 10:52 AM EST,Live Signal (S5),League Two,Walsall vs Shrewsbury,0-0,2H Home -0.50,1.95,1.00,Live HT,LOSS,-1.00
+Dec 19 · 10:52 AM EST,Adaptive Halftime Under,League Two,Newport County vs Oldham,0-0,Match Under 1.25 (at 0-0),1.80,1.00,Live HT,WIN,0.80
+Dec 19 · 10:51 AM EST,Halftime Home Edge,League Two,Accrington ST vs Chesterfield,2-0,2H Home +0.25,2.00,1.00,Live HT,HALF_WIN,0.50
+Dec 19 · 10:51 AM EST,Halftime Home Edge,NB I,Debreceni VSC vs Paks,2-2,2H Home +0.25,2.02,1.00,Live HT,LOSS,-1.00
+Dec 19 · 10:51 AM EST,Adaptive Halftime Under,Premier League,Bournemouth vs Coventry,1-0,Match Under 2.5 (at 1-0),1.98,1.00,Live HT,WIN,0.97
+Dec 19 · 10:51 AM EST,Adaptive Halftime Under,Championship,Partick vs Ayr Utd,1-0,Match Under 2.5 (at 1-0),1.88,1.00,Live HT,LOSS,-1.00
+Dec 19 · 10:51 AM EST,Adaptive Halftime Under,Premiership,ST Mirren vs Falkirk,2-0,Match Under 3.5 (at 2-0),1.98,1.00,Live HT,LOSS,-1.00
+Dec 19 · 10:51 AM EST,Halftime Home Edge,Premiership,Hibernian vs ST Johnstone,2-0,2H Home -0.25,1.82,1.00,Live HT,LOSS,-1.00
+Dec 19 · 10:51 AM EST,Adaptive Halftime Under,Premiership,Dundee Utd vs Kilmarnock,0-0,Match Under 1.75 (at 0-0),1.80,1.00,Live HT,WIN,0.80
+Dec 19 · 10:48 AM EST,Halftime Home Edge,Championship,Wrexham vs QPR,0-0,2H Home 0.0,1.80,1.00,Live HT,WIN,0.80
+Dec 19 · 10:48 AM EST,Live Signal (S1),Jupiler Pro League,SK Beveren vs KV Mechelen,0-1,Match Over 2.5 (at 0-1),1.82,1.00,Live HT,LOSS,-1.00
+Dec 19 · 10:27 AM EST,Red Card 11v10 Edge,Coupe de France,Thaon vs Quevilly,0-1,2H Home -0.25,1.80,1.00,Live HT,WIN,0.80
+Dec 19 · 10:27 AM EST,Halftime Home Edge,Coupe de France,St-Pryvé St-Hilaire vs Orleans,0-1,2H Home +0.75,2.00,1.00,Live HT,WIN,1.00
+Dec 19 · 10:27 AM EST,Halftime Home Edge,Bundesliga,FSV Mainz 05 vs 1. FC Köln,2-1,2H Home 0.0,1.80,1.00,Live HT,LOSS,-1.00
+Dec 19 · 10:27 AM EST,Live Signal (S5),Bundesliga,SV Elversberg vs Hamburger SV,0-0,2H Home -0.50,1.95,1.00,Live HT,LOSS,-1.00
+Dec 19 · 10:00 AM EST,High-xG 2H Over,Serie B,Padova vs Cesena,2-0,Match Over 3.25 (at 2-0),1.88,1.00,Live HT,LOSS,-1.00
+Dec 19 · 9:54 AM EST,Adaptive Halftime Under,Serie B,Juve Stabia vs Mantova,1-0,Match Under 2.5 (at 1-0),1.82,1.00,Live HT,LOSS,-1.00
+Dec 19 · 9:54 AM EST,Adaptive Halftime Under,Serie B,Carrarese vs Avellino,1-0,Match Under 2.5 (at 1-0),1.82,1.00,Live HT,WIN,0.82
+Dec 19 · 9:54 AM EST,Halftime Home Edge,Serie B,Benevento vs Pisa,2-1,2H Home 0.0,2.05,1.00,Live HT,WIN,1.05
+Dec 19 · 9:54 AM EST,Adaptive Halftime Under,Segunda Liga,Amarante vs Chaves,0-1,Match Under 2.25 (at 0-1),1.80,1.00,Live HT,HALF_WIN,0.40
+Dec 19 · 9:51 AM EST,Adaptive Halftime Under,HNL,NK Varazdin vs NK Lokomotiva Zagreb,0-0,Match Under 1.25 (at 0-0),1.90,1.00,Live HT,LOSS,-1.00
+Dec 19 · 9:48 AM EST,Adaptive Halftime Under,Serie A,Sassuolo vs Parma,0-1,Match Under 2.75 (at 0-1),1.80,1.00,Live HT,LOSS,-1.00
+Dec 19 · 8:51 AM EST,High-xG 2H Over,1. Lig,Esenler Erokspor vs Bandırmaspor,4-1,Match Over 6.5 (at 4-1),1.95,1.00,Live HT,WIN,0.95
+Dec 19 · 8:51 AM EST,Halftime Home Edge,La Liga,Sevilla vs Racing Santander,2-0,2H Home -0.50,1.95,1.00,Live HT,WIN,0.95
+Dec 19 · 8:48 AM EST,Adaptive Halftime Under,3. Liga,Hoffenheim II vs SV Wehen,0-0,Match Under 1.5 (at 0-0),1.98,1.00,Live HT,WIN,0.97
+Dec 19 · 8:33 AM EST,Adaptive Halftime Under,Premier League,Brentford vs Newcastle,1-1,Match Under 3.5 (at 1-1),1.90,1.00,Live HT,LOSS,-1.00
+Dec 19 · 8:25 AM EST,Live Signal (S7),3. Liga,Würzburger Kickers vs SG Sonnenhof Grossaspach,1-0,Match Over 3.5 (at 1-0),1.95,1.00,Live HT,WIN,0.95
+Dec 19 · 8:22 AM EST,Live Signal (S6),1. Lig,Kayserispor vs Boluspor,0-1,Match Over 2.75 (at 0-1),1.90,1.00,Live HT,LOSS,-1.00
+Dec 19 · 8:21 AM EST,Adaptive Halftime Under,League Two,Northampton vs Exeter City,1-2,Match Under 4.25 (at 1-2),1.88,1.00,Live HT,HALF_WIN,0.44
+Dec 19 · 8:18 AM EST,High-xG 2H Over,Championship,Watford vs Bolton,3-1,Match Over 5.5 (at 3-1),1.90,1.00,Live HT,LOSS,-1.00
+Dec 19 · 8:18 AM EST,Halftime Home Edge,Championship,Bristol City vs Cardiff,1-1,2H Home +0.25,1.82,1.00,Live HT,LOSS,-1.00
+Dec 19 · 7:54 AM EST,Adaptive Halftime Under,2. Bundesliga,VfL Wolfsburg vs Arminia Bielefeld,1-1,Match Under 3.5 (at 1-1),1.82,1.00,Live HT,WIN,0.82
+Dec 19 · 7:36 AM EST,Halftime Home Edge,HNL,Rudes vs HNK Gorica,0-1,2H Home +0.50,1.80,1.00,Live HT,WIN,0.80
+Dec 19 · 6:21 AM EST,Halftime Home Edge,1. Lig,Batman Petrolspor vs Antalyaspor,1-1,2H Home -0.25,2.08,1.00,Live HT,WIN,1.07
+Dec 19 · 6:21 AM EST,Adaptive Halftime Under,Süper Lig,Konyaspor vs Eyüpspor,1-0,Match Under 2.25 (at 1-0),1.98,1.00,Live HT,WIN,0.97
+Dec 19 · 2:51 AM EST,Adaptive Halftime Under,J1 League,Kawasaki Frontale vs Kashiwa Reysol,0-0,Match Under 1.75 (at 0-0),1.82,1.00,Live HT,LOSS,-1.00
+Dec 19 · 1:51 AM EST,Adaptive Halftime Under,A-League,Brisbane Roar vs Western Sydney Wanderers,0-0,Match Under 1.5 (at 0-0),1.90,1.00,Live HT,LOSS,-1.00
+Dec 19 · 1:51 AM EST,Adaptive Halftime Under,J1 League,Vissel Kobe vs Yokohama F. Marinos,1-1,Match Under 3.5 (at 1-1),1.85,1.00,Live HT,WIN,0.85
+Dec 19 · 1:09 AM EST,Adaptive Halftime Under,J1 League,Nagoya Grampus vs Sanfrecce Hiroshima,0-4,Match Under 5.75 (at 0-4),1.95,1.00,Live HT,WIN,0.95
+Dec 19 · 1:09 AM EST,Adaptive Halftime Under,J1 League,Mito Hollyhock vs FC Tokyo,0-0,Match Under 1.5 (at 0-0),1.80,1.00,Live HT,WIN,0.80
+Dec 18 · 11:57 PM EST,Halftime Home Edge,J1 League,Kyoto Sanga vs Fagiano Okayama,1-0,2H Home 0.0,1.82,1.00,Live HT,WIN,0.82
+Dec 18 · 11:54 PM EST,Halftime Home Edge,J1 League,JEF United Chiba vs Cerezo Osaka,0-0,2H Home 0.0,2.00,1.00,Live HT,WIN,1.00
+Dec 18 · 11:48 PM EST,Adaptive Halftime Under,A-League,Wellington Phoenix vs Auckland,1-2,Match Under 4.5 (at 1-2),1.82,1.00,Live HT,WIN,0.82
+Dec 18 · 10:09 PM EST,Adaptive Halftime Under,Major League Soccer,Vancouver Whitecaps vs New England Revolution,0-0,Match Under 1.5 (at 0-0),1.88,1.00,Live HT,WIN,0.88
+Dec 18 · 4:06 PM EST,Adaptive Halftime Under,Segunda Liga,Academica vs AVS,0-0,Match Under 1.5 (at 0-0),1.80,1.00,Live HT,WIN,0.80
+Dec 18 · 3:54 PM EST,Halftime Home Edge,Championship,West Brom vs Sheffield Utd,1-0,2H Home -0.25,2.05,1.00,Live HT,WIN,1.05
+Dec 18 · 3:51 PM EST,Halftime Home Edge,Coupe de France,Stade Bordelais vs Lorient,0-3,2H Home +1.0,1.80,1.00,Live HT,PUSH,0.00
+Dec 18 · 3:39 PM EST,Adaptive Halftime Under,League One,Cambridge United vs Stevenage,0-0,Match Under 1 (at 0-0),1.90,1.00,Live HT,PUSH,0.00
+Dec 18 · 3:33 PM EST,Halftime Home Edge,Coupe de France,Versailles vs Nantes,2-0,2H Home +0.25,1.95,1.00,Live HT,WIN,0.95
+Dec 18 · 3:33 PM EST,Halftime Home Edge,Coupe de France,Clermont Foot vs RED Star FC 93,2-0,2H Home +0.25,1.90,1.00,Live HT,WIN,0.90
+Dec 18 · 3:21 PM EST,Adaptive Halftime Under,Serie B,Hellas Verona vs Cremonese,0-1,Match Under 2.5 (at 0-1),1.90,1.00,Live HT,LOSS,-1.00
+Dec 18 · 2:57 PM EST,Adaptive Halftime Under,Eerste Divisie,FC Volendam vs Emmen,1-0,Match Under 2.75 (at 1-0),1.95,1.00,Live HT,WIN,0.95
+Dec 18 · 2:56 PM EST,Live Signal (S7),Bundesliga,Bayern München vs Werder Bremen,1-0,Match Over 4.25 (at 1-0),1.98,1.00,Live HT,LOSS,-1.00
+Dec 18 · 2:51 PM EST,Halftime Home Edge,Eerste Divisie,Waalwijk vs Jong Ajax,3-0,2H Home -0.50,1.95,1.00,Live HT,WIN,0.95
+Dec 18 · 2:51 PM EST,Adaptive Halftime Under,Eerste Divisie,MVV vs FC OSS,1-2,Match Under 4.5 (at 1-2),1.98,1.00,Live HT,LOSS,-1.00
+Dec 18 · 2:51 PM EST,Halftime Home Edge,Eerste Divisie,Helmond Sport vs Jong AZ,1-0,2H Home +0.25,1.85,1.00,Live HT,HALF_WIN,0.42
+Dec 18 · 2:51 PM EST,Adaptive Halftime Under,Eerste Divisie,De Graafschap vs Heracles,0-1,Match Under 2.75 (at 0-1),1.93,1.00,Live HT,HALF_LOSS,-0.50
+Dec 18 · 2:48 PM EST,Adaptive Halftime Under,Eredivisie,Telstar vs Willem II,2-0,Match Under 3.5 (at 2-0),1.95,1.00,Live HT,WIN,0.95
+Dec 18 · 2:48 PM EST,Adaptive Halftime Under,Eerste Divisie,NAC Breda vs Roda,1-0,Match Under 2.5 (at 1-0),1.93,1.00,Live HT,WIN,0.93
+Dec 18 · 1:48 PM EST,Live Signal (S5),3. Liga,FC Viktoria Köln vs Waldhof Mannheim,0-0,2H Home -0.25,1.77,1.00,Live HT,WIN,0.78
+Dec 18 · 1:21 PM EST,Adaptive Halftime Under,Serie A,Frosinone vs Lazio,0-2,Match Under 4 (at 0-2),1.98,1.00,Live HT,LOSS,-1.00
+Dec 18 · 12:59 PM EST,Adaptive Halftime Under,1. Lig,Bursaspor vs Ümraniyespor,1-0,Match Under 2.5 (at 1-0),1.95,1.00,Live HT,WIN,0.95
+Dec 18 · 12:59 PM EST,Halftime Home Edge,Süper Lig,Kasımpaşa vs Fenerbahçe,0-0,2H Home +0.75,1.95,1.00,Live HT,WIN,0.95
+Dec 18 · 12:59 PM EST,Adaptive Halftime Under,HNL,Istra 1961 vs NK Osijek,0-1,Match Under 2.5 (at 0-1),1.82,1.00,Live HT,LOSS,-1.00
+Dec 17 · 3:57 PM EST,High-xG 2H Over,UEFA Europa Conference League,Kauno Žalgiris vs SC Freiburg,0-2,Match Over 3.5 (at 0-2),1.98,1.00,Live HT,LOSS,-1.00
+Dec 17 · 3:51 PM EST,High-xG 2H Over,UEFA Europa Conference League,Monaco vs Lincoln Red Imps FC,5-0,Match Over 7.75 (at 5-0),1.88,1.00,Live HT,LOSS,-1.00
+Dec 17 · 3:51 PM EST,Live Signal (S5),UEFA Europa Conference League,FC Midtjylland vs HNK Hajduk Split,0-0,2H Home -0.50,1.93,1.00,Live HT,LOSS,-1.00
+Dec 17 · 3:51 PM EST,High-xG 2H Over,UEFA Europa Conference League,FC Lugano vs St. Truiden,2-0,Match Over 3.75 (at 2-0),1.88,1.00,Live HT,LOSS,-1.00
+Dec 17 · 3:51 PM EST,High-xG 2H Over,UEFA Europa Conference League,Atalanta vs Mjallby AIF,3-0,Match Over 5 (at 3-0),1.93,1.00,Live HT,LOSS,-1.00
+Dec 17 · 3:51 PM EST,Red Card 11v10 Edge,UEFA Europa Conference League,Ajax vs Getafe,1-0,2H Away -0.25,2.15,1.00,Live HT,WIN,1.15
+Dec 17 · 3:48 PM EST,High-xG 2H Over,UEFA Europa Conference League,FC Nordsjaelland vs KuPS,2-0,Match Over 4 (at 2-0),1.90,1.00,Live HT,WIN,0.90
+Dec 17 · 3:48 PM EST,High-xG 2H Over,UEFA Europa Conference League,SC Braga vs Egnatia Rrogozhinë,2-2,Match Over 6 (at 2-2),1.98,1.00,Live HT,PUSH,0.00
+Dec 17 · 3:24 PM EST,Live Signal (S7),UEFA Europa Conference League,Monaco vs Lincoln Red Imps FC,1-0,Match Over 4.75 (at 1-0),1.90,1.00,Live HT,WIN,0.90
+Dec 17 · 3:22 PM EST,Live Signal (S6),UEFA Europa Conference League,Ajax vs Getafe,1-0,Match Over 2.25 (at 1-0),1.93,1.00,Live HT,WIN,0.93
+Dec 17 · 11:52 AM EST,Live Signal (S7),Pro League,Al-Hilal Saudi FC vs Abha,0-0,Match Over 2 (at 0-0),1.80,1.00,Live HT,LOSS,-1.00
+Dec 16 · 3:51 PM EST,High-xG 2H Over,League Cup,Liverpool vs Bournemouth,2-0,Match Over 4 (at 2-0),1.90,1.00,Live HT,WIN,0.90
+Dec 16 · 2:49 PM EST,Live Signal (S6),Ekstraklasa,Jagiellonia vs Pogon Szczecin,1-0,Match Over 2.25 (at 1-0),1.80,1.00,Live HT,LOSS,-1.00
+Dec 16 · 1:57 PM EST,Live Signal (S1),Copa del Rey,Reddis vs Real Sociedad,1-0,Match Over 2.75 (at 1-0),1.85,1.00,Live HT,HALF_WIN,0.42
+Dec 16 · 1:51 PM EST,High-xG 2H Over,Copa del Rey,Girona vs Alaves,0-2,Match Over 3.25 (at 0-2),1.82,1.00,Live HT,HALF_LOSS,-0.50
+Dec 16 · 1:51 PM EST,Red Card 11v10 Edge,Copa del Rey,Castellón vs Albacete,1-1,2H Away -0.25,1.88,1.00,Live HT,LOSS,-1.00
+Dec 16 · 11:57 AM EST,High-xG 2H Over,Pro League,Al-Fayha vs Al-Nassr,1-2,Match Over 4.75 (at 1-2),1.85,1.00,Live HT,WIN,0.85
+Dec 16 · 10:39 AM EST,Live Signal (S1),Pro League,Al Shabab vs NEOM,0-1,Match Over 2.5 (at 0-1),1.85,1.00,Live HT,WIN,0.85
+Dec 15 · 3:36 PM EST,High-xG 2H Over,League Two,Colchester vs Port Vale,2-0,Match Over 3.25 (at 2-0),1.85,1.00,Live HT,HALF_LOSS,-0.50
+Dec 15 · 3:29 PM EST,Live Signal (S6),League One,Barnsley vs Milton Keynes Dons,1-0,Match Over 2.75 (at 1-0),1.98,1.00,Live HT,LOSS,-1.00
+Dec 15 · 12:51 PM EST,High-xG 2H Over,Pro League,Al-Ahli Jeddah vs Al-Ettifaq,2-1,Match Over 4.75 (at 2-1),1.98,1.00,Live HT,LOSS,-1.00
+Dec 15 · 10:42 AM EST,High-xG 2H Over,Pro League,Al-Hazm vs Al-Qadisiyah FC,1-3,Match Over 5.75 (at 1-3),1.90,1.00,Live HT,WIN,0.90
+Dec 14 · 6:51 PM EST,Live Signal (S1),Primera División,U. Catolica vs Everton de Vina,0-1,Match Over 2.5 (at 0-1),1.93,1.00,Live HT,WIN,0.93
+Dec 14 · 3:51 PM EST,High-xG 2H Over,Premier League,Hull City vs Tottenham,2-0,Match Over 3.5 (at 2-0),1.98,1.00,Live HT,LOSS,-1.00
+Dec 14 · 3:45 PM EST,Live Signal (S7),Primeira Liga,Benfica vs SC Braga,1-0,Match Over 4.25 (at 1-0),1.88,1.00,Live HT,WIN,0.88
+Dec 14 · 2:54 PM EST,Live Signal (S1),Eerste Divisie,Emmen vs Helmond Sport,0-1,Match Over 2.75 (at 0-1),1.77,1.00,Live HT,WIN,0.78
+Dec 14 · 1:48 PM EST,Live Signal (S5),Ekstraklasa,Piast Gliwice vs Zaglebie Lubin,0-0,2H Home -0.50,2.02,1.00,Live HT,WIN,1.02
+Dec 14 · 12:51 PM EST,High-xG 2H Over,Super League 1,Kifisia vs OFI,2-0,Match Over 3.25 (at 2-0),1.93,1.00,Live HT,WIN,0.93
+Dec 14 · 12:27 PM EST,Live Signal (S7),HNL,NK Lokomotiva Zagreb vs Dinamo Zagreb,0-1,Match Over 3.75 (at 0-1),1.80,1.00,Live HT,HALF_WIN,0.40
+Dec 14 · 12:03 PM EST,Live Signal (S1),Premier League,Karpaty vs Kryvbas KR,0-1,Match Over 2.5 (at 0-1),1.98,1.00,Live HT,WIN,0.97
+Dec 14 · 7:03 AM EST,High-xG 2H Over,Premier League,Obolon'-Brovar vs Epitsentr Dunayivtsi,2-0,Match Over 3.25 (at 2-0),1.80,1.00,Live HT,WIN,0.80
+Dec 13 · 3:51 PM EST,High-xG 2H Over,Segunda División,Valladolid vs Tenerife,2-0,Match Over 3.25 (at 2-0),1.93,1.00,Live HT,HALF_LOSS,-0.50
+Dec 13 · 3:35 PM EST,Live Signal (S7),La Liga,Real Madrid vs Osasuna,1-0,Match Over 3.75 (at 1-0),1.98,1.00,Live HT,WIN,0.97
+Dec 13 · 3:15 PM EST,Live Signal (S7),Ligue 1,Lyon vs Marseille,1-1,Match Over 4 (at 1-1),1.93,1.00,Live HT,LOSS,-1.00
+Dec 13 · 2:27 PM EST,Live Signal (S7),Eredivisie,Ajax vs Cambuur,1-0,Match Over 4 (at 1-0),1.90,1.00,Live HT,LOSS,-1.00
+Dec 13 · 1:54 PM EST,High-xG 2H Over,Primeira Liga,Vitória SC vs Alverca,2-0,Match Over 3.25 (at 2-0),1.77,1.00,Live HT,HALF_LOSS,-0.50
+Dec 13 · 1:18 PM EST,High-xG 2H Over,Jupiler Pro League,KV Mechelen vs Union St. Gilloise,0-2,Match Over 3.5 (at 0-2),1.82,1.00,Live HT,WIN,0.82
+Dec 13 · 12:57 PM EST,Live Signal (S1),Czech Liga,Slavia Praha vs Slovan Liberec,1-2,Match Over 4.5 (at 1-2),1.98,1.00,Live HT,LOSS,-1.00
+Dec 13 · 12:28 PM EST,Live Signal (S7),Super League 1,AEK Athens FC vs Volos NFC,1-0,Match Over 4 (at 1-0),1.98,1.00,Live HT,PUSH,0.00
+Dec 13 · 12:21 PM EST,High-xG 2H Over,Ekstraklasa,GKS Katowice vs Wisla Krakow,2-0,Match Over 3.5 (at 2-0),1.90,1.00,Live HT,WIN,0.90
+Dec 13 · 12:03 PM EST,High-xG 2H Over,1. Lig,Sarıyer vs Bursaspor,0-2,Match Over 3.25 (at 0-2),1.77,1.00,Live HT,LOSS,-1.00
+Dec 13 · 11:55 AM EST,High-xG 2H Over,Eliteserien,Sandefjord vs Valerenga,2-0,Match Over 3.75 (at 2-0),1.75,1.00,Live HT,LOSS,-1.00
+Dec 13 · 11:51 AM EST,High-xG 2H Over,Eliteserien,Rosenborg vs KFUM Oslo,3-0,Match Over 5.25 (at 3-0),1.98,1.00,Live HT,WIN,0.97
+Dec 13 · 11:51 AM EST,High-xG 2H Over,Eliteserien,Brann vs Aalesund,0-2,Match Over 4.25 (at 0-2),1.95,1.00,Live HT,LOSS,-1.00
+Dec 13 · 11:41 AM EST,Live Signal (S6),Ligue 1,Rennes vs Monaco,1-0,Match Over 3.5 (at 1-0),1.98,1.00,Live HT,WIN,0.97
+Dec 13 · 11:25 AM EST,High-xG 2H Over,Primeira Liga,Moreirense vs Famalicao,2-1,Match Over 4 (at 2-1),1.75,1.00,Live HT,PUSH,0.00
+Dec 13 · 11:22 AM EST,Live Signal (S6),Süper Lig,Fenerbahçe vs Trabzonspor,0-1,Match Over 3.5 (at 0-1),1.82,1.00,Live HT,WIN,0.82
+Dec 13 · 11:21 AM EST,Live Signal (S5),Super League,FC Lugano vs FC Thun,0-0,2H Home -0.50,1.95,1.00,Live HT,WIN,0.95
+Dec 13 · 11:00 AM EST,High-xG 2H Over,Jupiler Pro League,Club Brugge KV vs KVC Westerlo,2-0,Match Over 4 (at 2-0),1.75,1.00,Live HT,LOSS,-1.00
+Dec 13 · 9:52 AM EST,Live Signal (S3A),Segunda Liga,AVS vs Portimonense,0-0,2H Away -0.25,2.10,1.00,Live HT,LOSS,-1.00
+Dec 13 · 9:52 AM EST,Red Card 11v10 Edge,Ligue 1,Lorient vs Lille,0-0,2H Home -0.50,2.05,1.00,Live HT,WIN,1.05
+Dec 13 · 9:48 AM EST,Live Signal (S1),Serie A,Inter vs Torino,1-2,Match Over 4.75 (at 1-2),1.77,1.00,Live HT,WIN,0.78
+Dec 13 · 9:42 AM EST,High-xG 2H Over,Ekstraklasa,Cracovia Krakow vs Lech Poznan,1-2,Match Over 4.5 (at 1-2),1.77,1.00,Live HT,WIN,0.78
+Dec 13 · 9:24 AM EST,High-xG 2H Over,Eredivisie,Groningen vs Feyenoord,3-2,Match Over 7 (at 3-2),1.90,1.00,Live HT,WIN,0.90
+Dec 13 · 9:24 AM EST,Live Signal (S1),Eredivisie,Groningen vs Feyenoord,3-2,Match Over 7 (at 3-2),1.90,1.00,Live HT,WIN,0.90
+Dec 13 · 9:18 AM EST,Live Signal (S1),Bundesliga,Red Bull Salzburg vs Wolfsberger AC,1-2,Match Over 5.25 (at 1-2),1.93,1.00,Live HT,LOSS,-1.00
+Dec 13 · 8:50 AM EST,Live Signal (S6),Bundesliga,Red Bull Salzburg vs Wolfsberger AC,0-1,Match Over 4.25 (at 0-1),1.85,1.00,Live HT,HALF_LOSS,-0.50
+Dec 13 · 8:24 AM EST,High-xG 2H Over,2. Bundesliga,VfL Bochum vs 1. FC Heidenheim,2-1,Match Over 4.5 (at 2-1),1.80,1.00,Live HT,WIN,0.80
+Dec 13 · 7:48 AM EST,Live Signal (S1),Czech Liga,Sigma Olomouc vs Slovácko,1-2,Match Over 4.5 (at 1-2),1.82,1.00,Live HT,LOSS,-1.00
+Dec 13 · 6:51 AM EST,Live Signal (S1),Segunda Liga,Farense vs Amarante,0-1,Match Over 2.25 (at 0-1),1.90,1.00,Live HT,HALF_LOSS,-0.50
+Dec 13 · 6:51 AM EST,Live Signal (S1),Premier League,Veres Rivne vs FC Kharkiv,1-0,Match Over 2.25 (at 1-0),1.77,1.00,Live HT,LOSS,-1.00
+Dec 13 · 6:28 AM EST,Live Signal (S6),Premier League,Veres Rivne vs FC Kharkiv,1-0,Match Over 2.75 (at 1-0),1.80,1.00,Live HT,LOSS,-1.00
+Dec 13 · 6:21 AM EST,Live Signal (S1),1. Lig,Bandırmaspor vs Kayserispor,2-1,Match Over 4.5 (at 2-1),1.80,1.00,Live HT,WIN,0.80
+Dec 13 · 6:21 AM EST,High-xG 2H Over,Süper Lig,Kocaelispor vs Gençlerbirliği S.K.,2-1,Match Over 4.25 (at 2-1),1.93,1.00,Live HT,LOSS,-1.00
+Dec 13 · 6:20 AM EST,Live Signal (S6),Segunda Liga,Farense vs Amarante,0-1,Match Over 2.75 (at 0-1),1.80,1.00,Live HT,LOSS,-1.00
+Dec 13 · 6:01 AM EST,Live Signal (S6),1. Lig,Bandırmaspor vs Kayserispor,1-0,Match Over 3 (at 1-0),1.85,1.00,Live HT,WIN,0.85
+Dec 13 · 12:54 AM EST,High-xG 2H Over,J1 League,Kyoto Sanga vs JEF United Chiba,0-2,Match Over 3.25 (at 0-2),1.82,1.00,Live HT,WIN,0.82
+Dec 12 · 7:33 PM EST,High-xG 2H Over,Major League Soccer,New England Revolution vs Charlotte,2-0,Match Over 3.5 (at 2-0),1.82,1.00,Live HT,LOSS,-1.00
+Dec 12 · 4:24 PM EST,Live Signal (S5),Primeira Liga,GIL Vicente vs Sporting CP,0-0,2H Away -0.50,1.80,1.00,Live HT,WIN,0.80
+Dec 12 · 3:54 PM EST,Live Signal (S1),La Liga,Real Betis vs Racing Santander,0-1,Match Over 3.25 (at 0-1),1.93,1.00,Live HT,LOSS,-1.00
+Dec 12 · 3:54 PM EST,High-xG 2H Over,Eredivisie,PEC Zwolle vs Excelsior,0-2,Match Over 3.5 (at 0-2),1.80,1.00,Live HT,LOSS,-1.00
+Dec 12 · 3:34 PM EST,Live Signal (S6),La Liga,Real Betis vs Racing Santander,0-1,Match Over 3.75 (at 0-1),1.93,1.00,Live HT,LOSS,-1.00
+Dec 12 · 3:33 PM EST,Live Signal (S5),Ligue 1,Stade Brestois 29 vs Estac Troyes,0-0,2H Home -0.25,1.93,1.00,Live HT,LOSS,-1.00
+Dec 12 · 3:21 PM EST,High-xG 2H Over,2. Bundesliga,Dynamo Dresden vs Energie Cottbus,2-0,Match Over 3.75 (at 2-0),1.98,1.00,Live HT,LOSS,-1.00
+Dec 12 · 2:21 PM EST,High-xG 2H Over,NB I,Vasas vs Ujpest,0-2,Match Over 3.5 (at 0-2),1.90,1.00,Live HT,WIN,0.90
+Dec 12 · 2:18 PM EST,High-xG 2H Over,Bundesliga,Rapid Vienna vs Ried,2-0,Match Over 4 (at 2-0),1.93,1.00,Live HT,PUSH,0.00
+Dec 12 · 1:54 PM EST,High-xG 2H Over,Segunda Liga,Lusitânia Lourosa vs Tondela,2-0,Match Over 3.25 (at 2-0),1.82,1.00,Live HT,WIN,0.82
+Dec 12 · 1:51 PM EST,Live Signal (S1),Primeira Liga,Maritimo vs Rio Ave,0-1,Match Over 2.25 (at 0-1),1.85,1.00,Live HT,WIN,0.85
+Dec 12 · 1:24 PM EST,High-xG 2H Over,La Liga,Malaga vs Barcelona,0-3,Match Over 5 (at 0-3),1.82,1.00,Live HT,WIN,0.82
+Dec 12 · 1:24 PM EST,Live Signal (S1),Premier League,Manchester City vs Chelsea,0-1,Match Over 2.75 (at 0-1),1.95,1.00,Live HT,WIN,0.95
+Dec 12 · 1:12 PM EST,Live Signal (S6),Premier League,Manchester City vs Chelsea,0-1,Match Over 3 (at 0-1),1.93,1.00,Live HT,WIN,0.93
+Dec 12 · 12:51 PM EST,High-xG 2H Over,Czech Liga,Hradec Králové vs Zbrojovka Brno,0-2,Match Over 3.5 (at 0-2),1.98,1.00,Live HT,LOSS,-1.00
+Dec 12 · 12:51 PM EST,Live Signal (S1),Czech Liga,Hradec Králové vs Zbrojovka Brno,0-2,Match Over 3.5 (at 0-2),1.98,1.00,Live HT,LOSS,-1.00
+Dec 12 · 12:40 PM EST,Live Signal (S6),Super League,FC ST. Gallen vs FC Vaduz,1-0,Match Over 3.25 (at 1-0),1.77,1.00,Live HT,HALF_LOSS,-0.50
+Dec 12 · 12:33 PM EST,High-xG 2H Over,Ekstraklasa,Motor Lublin vs Widzew Łódź,0-2,Match Over 3.5 (at 0-2),1.82,1.00,Live HT,WIN,0.82
+Dec 12 · 12:33 PM EST,Live Signal (S1),Ekstraklasa,Motor Lublin vs Widzew Łódź,0-2,Match Over 3.5 (at 0-2),1.82,1.00,Live HT,WIN,0.82
